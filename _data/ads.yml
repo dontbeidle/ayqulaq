@@ -8,8 +8,8 @@
 #
 # Bannerni o'chirish uchun: enabled: false
 home_banner:
-  enabled: false
+  enabled: true
   image_desktop: /assets/images/ads/home-desktop.webp
   image_mobile: /assets/images/ads/home-mobile.webp
-  url: ""
-  alt: ""
+  url: "https://qalem.uz/?utm_source=ayqulaq"
+  alt: "Qálem — Qaraqalpaq tilinde qátesiz jazıwǵa kómeklesedi. qalem.uz"
