@@ -1,0 +1,14 @@
+{% assign ad = site.data.ads.home_banner %}
+{% if ad and ad.enabled and ad.image_desktop and ad.url != "" %}
+<aside class="ad-banner" aria-label="{{ site.data.translations.ad.label }}" data-animate>
+  <span class="ad-banner-label">{{ site.data.translations.ad.label }}</span>
+  <a href="{{ ad.url }}" class="ad-banner-link" target="_blank" rel="sponsored noopener noreferrer">
+    <picture>
+      {% if ad.image_mobile %}
+      <source media="(max-width: 480px)" srcset="{{ ad.image_mobile | relative_url }}" width="320" height="100">
+      {% endif %}
+      <img src="{{ ad.image_desktop | relative_url }}" alt="{{ ad.alt | escape }}" width="970" height="250" loading="lazy" decoding="async">
+    </picture>
+  </a>
+</aside>
+{% endif %}

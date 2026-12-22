@@ -24,7 +24,7 @@ bundle exec jekyll build        # Production build to _site/
 
 All UI text is centralized in `_data/translations.json` (Qaraqalpaq language). Templates access it via `site.data.translations`. Never hardcode UI strings in templates — always add keys to translations.json.
 
-Top-level keys: `site`, `nav`, `hero`, `home`, `tales`, `tale`, `about`, `footer`, `legal`, `meta`.
+Top-level keys: `site`, `nav`, `hero`, `home`, `tales`, `tale`, `about`, `footer`, `legal`, `meta`, `ad`.
 
 ### Tales Collection
 
@@ -36,6 +36,10 @@ Tales are markdown files in `_tales/` with URLs generated as `/tales/:title/`. F
 - `featured: true` — shows on homepage (first 3 featured tales displayed)
 - `moral` — displayed in a styled aside box at the end
 - `image` — optional hero image; falls back to a colored circle with the icon
+
+### Ad Banner
+
+A single static ad banner is shown on the home page only, between the featured tales and the about preview (`_includes/ad-banner.html`, styles in `_sass/_ad.scss`). It is configured in `_data/ads.yml` (`home_banner`: `enabled`, `image_desktop`, `image_mobile`, `url`, `alt`) and renders nothing unless `enabled: true` and `url` is set. Images go in `assets/images/ads/`: desktop 1940×500 (shown at 970×250), mobile 640×200 (shown at 320×100 below 480px), WebP/JPG ≤150 KB. Links use `rel="sponsored noopener noreferrer"`; keep banners plain image + link (no third-party scripts or tracking pixels) to stay consistent with the children's privacy policy.
 
 ### Animation System
 

@@ -1,0 +1,15 @@
+# Bosh sahifadagi reklama banneri
+#
+# Rasm o'lchamlari (retina uchun 2x):
+#   image_desktop: 1940×500 px  → saytda 970×250 ko'rinadi
+#   image_mobile:   640×200 px  → 480px dan tor ekranlarda 320×100 ko'rinadi
+# Format: WebP yoki JPG, har biri 150 KB dan oshmasin.
+# Rasmlarni assets/images/ads/ papkasiga qo'ying.
+#
+# Bannerni o'chirish uchun: enabled: false
+home_banner:
+  enabled: false
+  image_desktop: /assets/images/ads/home-desktop.webp
+  image_mobile: /assets/images/ads/home-mobile.webp
+  url: ""
+  alt: ""

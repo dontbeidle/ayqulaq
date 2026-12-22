@@ -1,0 +1,58 @@
+@use "variables" as *;
+
+// Ad banner (home page only)
+
+.ad-banner {
+  max-width: 970px;
+  margin: $space-lg auto;
+  padding: 0 $space-sm;
+  text-align: center;
+}
+
+.ad-banner-label {
+  display: block;
+  margin-bottom: $space-xs;
+  font-family: $font-body;
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: $color-text-muted;
+}
+
+.ad-banner-link {
+  display: block;
+  border-radius: $radius-lg;
+  overflow: hidden;
+  box-shadow: $shadow-soft;
+  transition: box-shadow $transition-base, transform $transition-base;
+
+  &:hover,
+  &:focus-visible {
+    box-shadow: $shadow-medium;
+    transform: translateY(-2px);
+  }
+
+  picture,
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+}
+
+@media (max-width: 480px) {
+  .ad-banner {
+    max-width: 320px + 2 * 16px;
+    margin: $space-md auto;
+  }
+
+  .ad-banner-link {
+    border-radius: $radius-md;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ad-banner-link:hover {
+    transform: none;
+  }
+}
